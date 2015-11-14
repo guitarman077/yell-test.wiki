@@ -1,6 +1,5 @@
 ###Ответ на задание 1
 
-Посмотреть код можно по следующий ссылке.
 [https://github.com/guitarman077/yell-test](https://github.com/guitarman077/yell-test)
 ###Ответ на задание 2
 
