@@ -16,7 +16,7 @@
 FROM data
 WHERE date IN (	SELECT 
         		MAX(date) 
-          	FROM instances 
+          	FROM data
           	GROUP BY type
           )`
 
