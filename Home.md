@@ -13,7 +13,7 @@
 `SELECT 
    type, 
    value
-FROM instances 
+FROM date
 WHERE date IN (	SELECT 
         		MAX(date) 
           	FROM instances 
